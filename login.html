@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="login.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="login.js" defer></script>
+  </head>
+  <body>
+    <section
+      class="container-fluid vh-100 d-flex justify-content-center align-items-center"
+    >
+      <form class="login col-3 bg-dark p-5 rounded" acion="">
+        <div class="d-flex justify-content-center">
+          <img class="img-fluid w-25" src="assets/ubold-logo.webp" alt="" />
+        </div>
+        <div class="form-floating my-3">
+          <input
+            id="emailInput" 
+            class="form-control"
+            type="text"
+            placeholder="Email"
+          />
+          <label class="form-label" for="">Correo</label>
+        </div>
+        <div class="form-floating my-3">
+          <input
+            id="passwordInput"
+            class="form-control"
+            type="text"
+            placeholder="Password"
+          />
+          <label class="form-label" for="">Contraseña</label>
+        </div>
+        <select name="" id="rolSelect" class="form-select my-3">
+          <option selected value="">Elige un rol</option>
+          <option value="administrador">administrador</option>
+          <option value="vendedor">vendedor</option>
+        </select>
+
+        <button id="loginButton" type="button" class="btn btn-primary">
+          Iniciar sesion
+        </button>
+      </form>
+    </section>
+    <div></div>
+  </body>
+</html>

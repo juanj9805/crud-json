@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+    <script src="guard.js"></script>
+    <script src="admin.js" defer></script>
+</head>
+<body>
+    
+    <nav id="navbar" class="contiainer-fluid row">
+        <div class="col-2">
+            <div class="d-flex align-items-center justify-content-center">
+                <img id="logoubold" src="logoubold.webp" alt="">
+                <p id="p-logo" style="color: white;">ubold</p>
+            </div>
+        </div>
+        <div id="contSearch" class="col-6">
+            <input id="searchNavbar" type="text" placeholder="Buscar producto">
+        </div>
+        <div class="col-2">
+            <div id="options" class="d-flex">
+                <span><a href=""><img id="bellOption"  src="notification.svg" alt=""></a></span>
+                <span><a href=""><img id="gridOption" src="grid.svg" alt=""></a></span>
+                <span><a href=""><img id="profileOption" src="profile.svg" alt=""></a></span>
+            </div>
+        </div>
+        <div class="col-2">
+            <div id="userOptions">
+                <span><a href=""><img id="settingsOption" src="settings.svg"alt=""></a></span>
+            </div>
+            
+        </div>
+    </nav>
+    
+
+    <!--
+    este sera un modal o una alert que salga cuando se ingrese al panel de administrador y cuando pase un momento se cierra
+    <section name="main_admin">
+        <div id="bgTextWelcome" class="d-flex justify-content-center"> 
+            <div class="row">
+                <h2 id="welcomeText" class="fs-3">Bienvenido al panel de administrador</h2>
+            </div>
+        </div>
+    </section>-->
+    
+    <div class="layout row"> 
+    
+        <aside class="sidebar col-2">
+        
+            <p class="menu-title">Navegación</p>
+            <ul class="menu">
+                <li>Dashboard</li>
+                <li>Landing Page</li>
+            </ul>
+            <p class="menu-title">ECOMMERCE</p>
+            <ul id="actionsSidebar" class="menu">
+                <li class="active"> Products</li>
+                <li>Listing</li>
+                <li>Orders</li>
+                <li>Customers</li>
+                <li class="" id="createProfile">Crear perfil</li>
+            </ul>
+            <ul class="menu">
+                <li id="logout" >Cerrar sesion</li>
+            </ul>
+        </aside>
+
+            <div class="col-10">
+    <div id="productRows" class="p-2">
+        
+        <div class="d-flex justify-content-between align-items-end pb-2">
+            <div id="productText">Productos</div>
+            <div id="productTest">
+                <h3>test</h3>
+            </div>
+                <div id="buttonCont">
+                    <button id="buttonAdd" class="btn btn-primary">
+                        Agregar producto
+                    </button>
+                </div>
+        </div>
+
+        <table id="table" class="table">
+            <thead id="tableHead" class="table-dark">
+                <tr id="tableRow">
+                    <th>Nombre</th>
+                    <th>Stock</th>
+                    <th>Precio</th>
+                    <th>Status</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody id="bodyTable">
+                </tbody>
+        </table>
+        
+    </div>
+</div>
+</div>
+
+    </div>
+    
+
+    
+    
+</body>
+</html>

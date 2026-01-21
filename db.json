@@ -1,0 +1,6 @@
+  {
+    "profiles": [
+      { "id": "1769034377513", "email": "admin@mail.com", "password": "123", "rol" : "administrador"},
+      { "id": "1769034377512", "email": "vendedor@mail.com", "password": "123", "rol" : "vendedor"}
+    ]
+  }
